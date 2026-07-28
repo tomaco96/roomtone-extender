@@ -1,0 +1,13 @@
+# Requeridos
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12
+
+# Opcional: limpieza con IA (DeepFilterNet).
+# deepfilternet
+# torch
+# torchaudio
+
+# Opcional: autodeteccion de silencios con Silero VAD.
+# Reutiliza torch/torchaudio si ya los instalaste para DeepFilterNet.
+# silero-vad
